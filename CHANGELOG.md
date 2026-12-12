@@ -6,6 +6,8 @@ to [Semantic Versioning][semver].
 
 ## [Unreleased]
 
+## [v0.4.1] — 2026-12-12
+
 ### Fixed
 
 - **The alert detail page no longer hangs on wide characters.** An
