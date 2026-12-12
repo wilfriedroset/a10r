@@ -16,10 +16,12 @@ to [Semantic Versioning][semver].
 
 ### Security
 
-- **Built with Go 1.27.3.** Go 1.27.2 has a standard library
+- **Built with Go 1.27.5.** Go 1.27.2 has a standard library
   vulnerability that the backend TLS transport can reach:
   GO-2026-6809, which keeps trusting compromised intermediate
-  certificates. Go 1.27.3 fixes it.
+  certificates. Go 1.27.3 fixes it. Go 1.27.4 fixes GO-2026-6859 in
+  `net/http`, and Go 1.27.5 fixes GO-2026-7052 in the HTTP/2 client
+  that the backend transport uses.
 
 ## [v0.4.0] — 2026-10-11
 
